@@ -19,7 +19,7 @@ When you run the app using _npm start_ you will be greeted with the first page w
 
 
 # Schedule List (myList) Page
-This page contains a list of events in boxes that contain all the details including the **event, date, time and description**, this page allows users to delete and edit scheduled events.
+This page contains a list of events in boxes that contain all the details including the **event, date, time and description**, this page allows users to delete and edit scheduled events, There is a timer located at the bottom of each box that acts as a countdown to the event.
 
 ## Delete
 * In order to delete an event you must press the red button that is named "Delete" that is located beside the even you wish to delete.
